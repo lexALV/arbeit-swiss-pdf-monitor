@@ -1,25 +1,241 @@
 [
   {
-    "change_type": "Entfernt",
-    "identity": "de\u001fweisungen\u001fweisung avg öav.pdf",
+    "change_type": "PDF geändert",
+    "identity": "de\u001fweisungen\u001fweisung avig ale.pdf",
     "language": "de",
     "category": "Weisungen",
-    "title": "Weisung AVG öAV (AVG-Praxis öAV) gültig ab 1.7.2025",
-    "pdf_url": "",
+    "title": "Weisung AVIG ALE (Arbeitslosenentschädigung) (AVIG-Praxis ALE) gültig ab 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/7becb94f-0fbf-4709-baad-ce0902ceec2d.pdf",
     "changed_fields": [
-      "Dokument entfernt"
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
     ],
-    "downloadable": false
+    "downloadable": true
   },
   {
-    "change_type": "Neu",
-    "identity": "de\u001fweisungen\u001fweisung avg öav.pdf",
+    "change_type": "PDF geändert",
+    "identity": "de\u001fweisungen\u001fweisung avig amm.pdf",
     "language": "de",
     "category": "Weisungen",
-    "title": "Weisung AVG öAV (AVG-Praxis öAV) gültig ab 1.7.2025",
-    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/10/14/02d04657-c585-4c4f-ae3e-ce7257ccb5e0.pdf",
+    "title": "Weisung AVIG AMM (Arbeitsmarktliche Massnahmen) (AVIG-Praxis AMM) gültig ab 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/e96493f3-e4b4-4a2f-9abe-530716431c48.pdf",
     "changed_fields": [
-      "Neues Dokument"
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
+    ],
+    "downloadable": true
+  },
+  {
+    "change_type": "PDF geändert",
+    "identity": "de\u001fweisungen\u001fweisung avig kae.pdf",
+    "language": "de",
+    "category": "Weisungen",
+    "title": "Weisung AVIG KAE (Kurzarbeitsentschädigung) (AVIG-Praxis KAE) gültig ab 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/15fe6975-ddc9-45d3-b3d8-4c39f1d8baa9.pdf",
+    "changed_fields": [
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
+    ],
+    "downloadable": true
+  },
+  {
+    "change_type": "PDF geändert",
+    "identity": "de\u001fweisungen\u001fweisung avig rvei.pdf",
+    "language": "de",
+    "category": "Weisungen",
+    "title": "Weisung AVIG RVEI (Rückforderung, Verrechnung, Erlass und Inkasso) (AVIG-Praxis RVEI) gültig ab 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/b04da6d0-f59c-4b32-be4b-48ace2226d73.pdf",
+    "changed_fields": [
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
+    ],
+    "downloadable": true
+  },
+  {
+    "change_type": "PDF geändert",
+    "identity": "de\u001fweisungen\u001fweisung avig swe.pdf",
+    "language": "de",
+    "category": "Weisungen",
+    "title": "Weisung AVIG SWE (Schlechtwetterentschädigung) (AVIG-Praxis SWE) gültig ab 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/71e0a2a6-6b3a-4f33-995b-8e1f6a0a1410.pdf",
+    "changed_fields": [
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
+    ],
+    "downloadable": true
+  },
+  {
+    "change_type": "PDF geändert",
+    "identity": "fr\u001fweisungen\u001fdirective laci ic.pdf",
+    "language": "fr",
+    "category": "Weisungen",
+    "title": "Directive LACI IC (Indemnité de chômage) (Bulletin LACI IC) valable dès 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/295b498f-61bb-4611-bf28-cab2ed68ac6b.pdf",
+    "changed_fields": [
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
+    ],
+    "downloadable": true
+  },
+  {
+    "change_type": "PDF geändert",
+    "identity": "fr\u001fweisungen\u001fdirective laci intemp.pdf",
+    "language": "fr",
+    "category": "Weisungen",
+    "title": "Directive LACI INTEMP (Indemnité en cas d'intempéries) (Bulletin LACI INTEMP) valable dès 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/62441da5-8442-4ab2-9989-e937ffe328e6.pdf",
+    "changed_fields": [
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
+    ],
+    "downloadable": true
+  },
+  {
+    "change_type": "PDF geändert",
+    "identity": "fr\u001fweisungen\u001fdirective laci mmt.pdf",
+    "language": "fr",
+    "category": "Weisungen",
+    "title": "Directive LACI MMT (Mesures du marché du travail) (Bulletin LACI MMT) valable dès 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/f03cb695-b024-4297-a221-cea8968b96e8.pdf",
+    "changed_fields": [
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
+    ],
+    "downloadable": true
+  },
+  {
+    "change_type": "PDF geändert",
+    "identity": "fr\u001fweisungen\u001fdirective laci rcre.pdf",
+    "language": "fr",
+    "category": "Weisungen",
+    "title": "Directive LACI RCRE (Restitution, compensation, remise et encaissement) (Bulletin LACI RCRE) valable dès 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/2ffbaa35-74a3-4c3f-95e2-3d6453b4fefd.pdf",
+    "changed_fields": [
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
+    ],
+    "downloadable": true
+  },
+  {
+    "change_type": "PDF geändert",
+    "identity": "fr\u001fweisungen\u001fdirective laci rht.pdf",
+    "language": "fr",
+    "category": "Weisungen",
+    "title": "Directive LACI RHT (Indemnité en cas de réduction de l'horaire de travail) (Bulletin LACI RHT) valable dès 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/73a01d6d-9c8f-471a-86a9-d3c2ff4a2725.pdf",
+    "changed_fields": [
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
+    ],
+    "downloadable": true
+  },
+  {
+    "change_type": "PDF geändert",
+    "identity": "it\u001fweisungen\u001fdirettiva ladi id.pdf",
+    "language": "it",
+    "category": "Weisungen",
+    "title": "Direttiva LADI ID (Indennità di disoccupazione) (Prassi LADI ID) valida dal 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/5326ace0-996a-43cf-85d6-a90dfe903675.pdf",
+    "changed_fields": [
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
+    ],
+    "downloadable": true
+  },
+  {
+    "change_type": "PDF geändert",
+    "identity": "it\u001fweisungen\u001fdirettiva ladi ilr.pdf",
+    "language": "it",
+    "category": "Weisungen",
+    "title": "Direttiva LADI ILR (Indennità per lavoro ridotto) (Prassi LADI ILR) valida dal 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/64e72d15-f33b-41f0-bce9-1ab3069c6e56.pdf",
+    "changed_fields": [
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
+    ],
+    "downloadable": true
+  },
+  {
+    "change_type": "PDF geändert",
+    "identity": "it\u001fweisungen\u001fdirettiva ladi ipi.pdf",
+    "language": "it",
+    "category": "Weisungen",
+    "title": "Direttiva LADI IPI (Indennità per intemperie) (Prassi LADI IPI) valida dal 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/18a9812c-ddfa-4353-a63a-7ea27f307a51.pdf",
+    "changed_fields": [
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
+    ],
+    "downloadable": true
+  },
+  {
+    "change_type": "PDF geändert",
+    "identity": "it\u001fweisungen\u001fdirettiva ladi pml.pdf",
+    "language": "it",
+    "category": "Weisungen",
+    "title": "Direttiva LADI PML (Provvedimenti inerenti al mercato del lavoro) (Prassi LADI PML) valida dal 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/25495b23-9193-4b1f-ac68-be36c24f27f2.pdf",
+    "changed_fields": [
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
+    ],
+    "downloadable": true
+  },
+  {
+    "change_type": "PDF geändert",
+    "identity": "it\u001fweisungen\u001fdirettiva ladi rcci.pdf",
+    "language": "it",
+    "category": "Weisungen",
+    "title": "Direttiva LADI RCCI (Restituzione, compensazione, condono e incasso) (Prassi LADI RCCI) valida dal 1.1.2027",
+    "pdf_url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/12/21/aee07dc2-8e85-499d-aa9a-bdd8036bc840.pdf",
+    "changed_fields": [
+      "PDF-Inhalt",
+      "PDF-Adresse",
+      "Titel",
+      "Seitendatum",
+      "Link-Datum"
     ],
     "downloadable": true
   }
